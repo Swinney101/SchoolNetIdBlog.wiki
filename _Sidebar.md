@@ -1,4 +1,6 @@
 Things to Accomplish
+
+
 1. Detailed Commenting
 2. Responsive Design
 3. Mobile Friendly
